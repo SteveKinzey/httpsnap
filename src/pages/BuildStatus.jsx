@@ -7,6 +7,7 @@ import StatusRow from "@/components/build/StatusRow";
 import StatusSummary from "@/components/build/StatusSummary";
 import FileInventory from "@/components/build/FileInventory";
 import ReleasePanel from "@/components/build/ReleasePanel";
+import DownloadTotals from "@/components/build/DownloadTotals";
 import { brand } from "@/lib/brand";
 import { buildStageCounts, buildStages, extensionVersion } from "@/lib/buildStatus";
 
@@ -77,6 +78,8 @@ export default function BuildStatus() {
 
         {role === "admin" && (
           <>
+            <DownloadTotals />
+
             <ReleasePanel />
 
             <StatusSummary counts={buildStageCounts} />
