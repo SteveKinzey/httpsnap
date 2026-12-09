@@ -6,6 +6,7 @@ import { base44 } from "@/api/base44Client";
 import StatusRow from "@/components/build/StatusRow";
 import StatusSummary from "@/components/build/StatusSummary";
 import FileInventory from "@/components/build/FileInventory";
+import ReleasePanel from "@/components/build/ReleasePanel";
 import { brand } from "@/lib/brand";
 import { buildStageCounts, buildStages, extensionVersion } from "@/lib/buildStatus";
 
@@ -76,6 +77,8 @@ export default function BuildStatus() {
 
         {role === "admin" && (
           <>
+            <ReleasePanel />
+
             <StatusSummary counts={buildStageCounts} />
 
             <div className="space-y-4">
